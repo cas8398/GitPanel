@@ -1,0 +1,14 @@
+
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=GitPanel
+GenericName=Git Source Control
+Comment=Lightweight native Git source control panel
+Exec=gitpanel --last
+TryExec=gitpanel
+Icon=io.github.cas8398.GitPanel
+Terminal=false
+StartupNotify=true
+Categories=Development;RevisionControl;
+Keywords=Git;Version Control;Source Control;Repository;Commit;Diff;Stage;Push;Pull;Fetch;

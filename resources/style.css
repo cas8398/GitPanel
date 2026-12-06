@@ -1,0 +1,148 @@
+/* GitPanel
+ * Native GTK4 application stylesheet.
+ *
+ * Preserve system colors, typography, and accessibility.
+ */
+
+/* --------------------------------------------------
+ * Typography
+ * -------------------------------------------------- */
+
+.heading {
+    font-weight: 600;
+}
+
+.title-3 {
+    font-size: 1.15em;
+    font-weight: 600;
+}
+
+.caption {
+    font-size: 0.85em;
+}
+
+.dim-label {
+    opacity: 0.72;
+}
+
+/* --------------------------------------------------
+ * Changed files
+ * -------------------------------------------------- */
+
+.changes-list {
+    background-color: transparent;
+}
+
+.change-row {
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+}
+
+.change-row .file-button {
+    padding: 4px 6px;
+    min-height: 26px;
+    border-radius: 4px;
+}
+
+.change-row button {
+    min-width: 24px;
+    min-height: 24px;
+    padding: 3px;
+}
+
+.change-row button.flat:hover {
+    background-color: alpha(currentColor, 0.08);
+}
+
+.change-row button.flat:active {
+    background-color: alpha(currentColor, 0.14);
+}
+
+/* --------------------------------------------------
+ * File status indicators
+ * -------------------------------------------------- */
+
+.file-status {
+    font-family: monospace;
+    font-weight: 600;
+    font-size: 0.9em;
+    min-width: 18px;
+}
+
+.status-added {
+    color: #2e9b59;
+}
+
+.status-modified {
+    color: #c18b25;
+}
+
+.status-deleted {
+    color: #d64b4b;
+}
+
+.status-renamed {
+    color: #4488cc;
+}
+
+.status-conflict {
+    color: #d64b4b;
+}
+
+.status-unknown {
+    opacity: 0.65;
+}
+
+/* --------------------------------------------------
+ * Changes sections
+ * -------------------------------------------------- */
+
+expander>title {
+    padding: 6px 4px;
+    font-weight: 600;
+}
+
+expander>title:hover {
+    background-color: alpha(currentColor, 0.04);
+    border-radius: 4px;
+}
+
+/* --------------------------------------------------
+ * Commit editor
+ * -------------------------------------------------- */
+
+.commit-editor {
+    font-size: 0.95em;
+}
+
+.commit-editor text {
+    padding: 2px;
+}
+
+/* --------------------------------------------------
+ * Diff viewer
+ * -------------------------------------------------- */
+
+.diff-view {
+    font-family: monospace;
+    font-size: 0.92em;
+}
+
+.warning {
+    color: #c18b25;
+    font-weight: 500;
+}
+
+/* --------------------------------------------------
+ * Scrollbars
+ * -------------------------------------------------- */
+
+scrollbar slider {
+    min-width: 6px;
+    min-height: 6px;
+}
+
+/* --------------------------------------------------
+ * End of stylesheet
+ * -------------------------------------------------- */
